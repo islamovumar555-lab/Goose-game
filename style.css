@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+ 
+#game {
+    margin: 20px auto;
+}
+ 
+#goose {
+    width: 220px;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+ 
+#goose:active {
+    transform: scale(1.1);
+}
+ 
+h1 {
+    color: #444;
+}
